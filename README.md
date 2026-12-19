@@ -18,7 +18,7 @@ Hi 👋, I'm Ayesha
 
 - ⚡ Fun fact **Always curious, constantly learning, and occasionally debugging.**
 
-- 👨‍💻 All of my projects are available at **[https://ayeshaxsa.github.io/Portfolio/](https://ayeshaxsa.github.io/Portfolio/)**
+- 👨‍💻 All of my projects are available at **[github](https://https://github.com/ayeshaxsa)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -33,14 +33,3 @@ Hi 👋, I'm Ayesha
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ayeshaxsa&show_icons=true&locale=en" alt="ayeshaxsa" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ayeshaxsa&" alt="ayeshaxsa" /></p>
-
- and I'm currently expanding my skills to build smart and impactful applications.
-
-- 🌱 Currently learning: ML concepts and foundational data science
-- 🛠️ Tools I use: VS Code, Git,
-- 🎯 Goal: Build AI-powered projects and deploy them on the web
-
----
-
-Checkout my Portfolio:
-[Ayesha](https://ayeshaxsa.github.io/Portfolio/)
